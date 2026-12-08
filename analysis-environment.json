@@ -1,0 +1,9 @@
+{
+  "scope": "Analysis and figure rendering only; not the A100 simulation runtime",
+  "python_requirement": "Python 3.10 or later for revision recheck; primary summary uses standard library",
+  "locally_available_rendering_versions": {
+    "numpy": "1.26.4",
+    "matplotlib": "3.10.8"
+  },
+  "installation": "No automatic package download is performed by the supplied scripts."
+}

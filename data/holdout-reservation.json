@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "project_id": "543ce8cb-642f-4b37-abff-ae13bbd9be98",
+  "created_at_utc": "2026-10-17T02:37:36.290347+00:00",
+  "purpose": "Separate follow-up genuine packed-W4/int8-A8 2x2 test; no final outcomes used for configuration choice",
+  "suite": "libero_spatial",
+  "checkpoint_revision": "a24e7bc4497acbd00cad5404419729080eb25178",
+  "suite_task_count": 10,
+  "suite_initial_states_per_task": 50,
+  "development_task_ids": [
+    0,
+    1
+  ],
+  "independent_final_task_ids": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "independent_final_initial_state_ids": [
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39
+  ],
+  "repeat_seeds": [
+    53,
+    67,
+    79
+  ],
+  "planned_attempts_per_arm": 480,
+  "planned_core_arms": [
+    "U_E1",
+    "P4_E1",
+    "U_E4",
+    "P4_E4"
+  ],
+  "task_training_exposure": "unknown; held out only from this project development and previous final initial states/seeds",
+  "status": "indices_reserved_only; no GPU experiment launched; budget gated"
+}

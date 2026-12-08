@@ -296,13 +296,13 @@ fig5.savefig(HERE.parent / "figures/figure5.png", dpi=320)
 plt.close(fig5)
 
 manifest = {
-    "sources": ["outputs/quantvla-packed-w4a8-final-analysis-v1.json",
+    "sources": ["data/frozen_analysis.json",
                 "data/table-3-development-diagnostics.csv",
                 "data/module-attribution.json",
                 "data/memory-lifecycle.json",
                 "data/offline-target-summary.json",
                 "data/offline-producer-result.json"],
-    "transformations": "Figures 1 and 3 use frozen paired contrasts and direct arm means; Figure 2 reads the archived development table. Figure 3 multiplies success fractions by 100. No new inference.",
+    "transformations": "Manuscript Figure 2 (figure3.pdf) uses direct frozen arm means; Figure 3 (figure1.pdf) uses frozen paired contrasts; Figure 6 (figure2.pdf) reads the archived development table. Success fractions are multiplied by 100 for percent or percentage points. No new inference.",
     "palette": {"reference_BF16_backbone": BLUE, "packed_or_development": ORANGE,
                 "paired_E1_effect": BLUE, "paired_E4_effect": ORANGE,
                 "offline_target": GREEN,

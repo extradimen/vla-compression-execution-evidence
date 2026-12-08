@@ -1,13 +1,13 @@
 {
   "sources": [
-    "outputs/quantvla-packed-w4a8-final-analysis-v1.json",
+    "data/frozen_analysis.json",
     "data/table-3-development-diagnostics.csv",
     "data/module-attribution.json",
     "data/memory-lifecycle.json",
     "data/offline-target-summary.json",
     "data/offline-producer-result.json"
   ],
-  "transformations": "Figures 1 and 3 use frozen paired contrasts and direct arm means; Figure 2 reads the archived development table. Figure 3 multiplies success fractions by 100. No new inference.",
+  "transformations": "Manuscript Figure 2 = figure3.pdf: frozen arm means. Figure 3 = figure1.pdf: frozen paired contrasts. Figure 6 = figure2.pdf: archived development table. Success fractions converted to percent/percentage points; no new inference.",
   "palette": {
     "reference_BF16_backbone": "#0072B2",
     "packed_or_development": "#E69F00",

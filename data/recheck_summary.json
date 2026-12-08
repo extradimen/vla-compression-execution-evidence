@@ -1,0 +1,310 @@
+{
+  "scope": "Read-only recomputation from sealed release CSV and existing development JSON; no new inference",
+  "sources_sha256": {
+    "outputs/erx-full-manuscript-v1/ERX_supplement_episodes.csv": "487ac08853c4ff29e257283e0e8fcffba78af12d7cc9a982d87dc0a8c8d68e5c",
+    "outputs/erx-full-manuscript-v1/ERX_supplement_batches.csv": "cae684fdb2e3b75690abdf9c7873ad101e9aba8f3ea93f16e2f86b722f6d9e21",
+    "outputs/erx-full-manuscript-v1/ERX_supplement_frozen_analysis.json": "42db803d992dfd9bc3b337c56098b27ac144a545ac3e100787938f684b35ba5f",
+    "outputs/erx-full-manuscript-v1/ERX_supplement_memory-lifecycle.json": "e96f22b3c66e2c9598fa149a04dbc8464ccafcd3d48a073747660bfd5f77185f",
+    "outputs/erx-full-manuscript-v1/ERX_supplement_offline-target-summary.json": "412c05c46d5278db1a419e049af5fe39577eda749065d8c5eabe99c0db962492",
+    "outputs/erx-full-manuscript-v1/ERX_supplement_offline-producer-result.json": "c5ebd2a8b61c51381bda5a1777098bf02723c17f707b99e6a95283ce65a484c9",
+    "configs/quantvla-packed-w4a8-followup-holdout-v1.json": "436dd8a6530afb17c8f23383d81b3ace82628377135468c0f99f16563920edde"
+  },
+  "final_grid": {
+    "episodes": 1920,
+    "batches": 96,
+    "paired_conditions": 480,
+    "task_ids": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "development_task_ids": [
+      0,
+      1
+    ],
+    "arms": [
+      {
+        "arm": "U_E1",
+        "episodes": 480,
+        "successes": 428,
+        "success_rate": 0.8916666666666667,
+        "mean_all_attempt_episode_wall_s": 40.96823688476725,
+        "mean_inference_calls_per_episode": 122.1875,
+        "total_inference_calls": 58650,
+        "mean_boundary_action_l2_per_episode": 0.11296766548873378,
+        "mean_policy_inference_s_per_call": 0.29169722538820536,
+        "max_batch_allocator_bytes": 5682665472,
+        "frozen_gpu_seconds_per_success": 47.94663426401869,
+        "frozen_observation_age_s": 0.29445816671933095
+      },
+      {
+        "arm": "P4_E1",
+        "episodes": 480,
+        "successes": 437,
+        "success_rate": 0.9104166666666667,
+        "mean_all_attempt_episode_wall_s": 72.31072436036509,
+        "mean_inference_calls_per_episode": 121.65208333333334,
+        "total_inference_calls": 58393,
+        "mean_boundary_action_l2_per_episode": 0.1077608621868693,
+        "mean_policy_inference_s_per_call": 0.5487206885518779,
+        "max_batch_allocator_bytes": 10904325120,
+        "frozen_gpu_seconds_per_success": 82.298879597254,
+        "frozen_observation_age_s": 0.552091092614826
+      },
+      {
+        "arm": "U_E4",
+        "episodes": 480,
+        "successes": 453,
+        "success_rate": 0.94375,
+        "mean_all_attempt_episode_wall_s": 12.54529975723611,
+        "mean_inference_calls_per_episode": 28.677083333333332,
+        "total_inference_calls": 13765,
+        "mean_boundary_action_l2_per_episode": 0.1538606097004301,
+        "mean_policy_inference_s_per_call": 0.2932399768644658,
+        "max_batch_allocator_bytes": 5682665472,
+        "frozen_gpu_seconds_per_success": 15.202186216335539,
+        "frozen_observation_age_s": 0.33580581517886454
+      },
+      {
+        "arm": "P4_E4",
+        "episodes": 480,
+        "successes": 452,
+        "success_rate": 0.9416666666666667,
+        "mean_all_attempt_episode_wall_s": 20.319308676740185,
+        "mean_inference_calls_per_episode": 29.102083333333333,
+        "total_inference_calls": 13969,
+        "mean_boundary_action_l2_per_episode": 0.13255803095604046,
+        "mean_policy_inference_s_per_call": 0.5501193864622083,
+        "max_batch_allocator_bytes": 10904325120,
+        "frozen_gpu_seconds_per_success": 23.634198610619475,
+        "frozen_observation_age_s": 0.5948000646859134
+      }
+    ],
+    "pairing": {
+      "1": {
+        "discordant_00": 19,
+        "discordant_01_U_fail_P4_success": 33,
+        "discordant_10_U_success_P4_fail": 24,
+        "concordant_11": 404,
+        "leave_one_task_out": [
+          {
+            "omitted_task_id": 2,
+            "success_diff_pp": 2.857142857142857,
+            "wall_diff_s": 31.470710807088818
+          },
+          {
+            "omitted_task_id": 3,
+            "success_diff_pp": -0.4761904761904762,
+            "wall_diff_s": 32.970050843008735
+          },
+          {
+            "omitted_task_id": 4,
+            "success_diff_pp": 2.619047619047619,
+            "wall_diff_s": 30.39932391077025
+          },
+          {
+            "omitted_task_id": 5,
+            "success_diff_pp": 3.0952380952380953,
+            "wall_diff_s": 30.94295295766427
+          },
+          {
+            "omitted_task_id": 6,
+            "success_diff_pp": 1.9047619047619049,
+            "wall_diff_s": 31.698850046421978
+          },
+          {
+            "omitted_task_id": 7,
+            "success_diff_pp": 2.380952380952381,
+            "wall_diff_s": 30.332318553885923
+          },
+          {
+            "omitted_task_id": 8,
+            "success_diff_pp": 1.6666666666666667,
+            "wall_diff_s": 31.604343392611536
+          },
+          {
+            "omitted_task_id": 9,
+            "success_diff_pp": 0.9523809523809524,
+            "wall_diff_s": 31.32134929333115
+          }
+        ],
+        "frozen_task_cluster_bootstrap": {
+          "success_rate_difference": {
+            "estimate": 0.018750000000000017,
+            "task_cluster_percentile_95ci": [
+              -0.02916666666666662,
+              0.07708333333333335
+            ],
+            "per_task": [
+              -0.04999999999999993,
+              0.18333333333333335,
+              -0.033333333333333326,
+              -0.06666666666666665,
+              0.01666666666666672,
+              -0.016666666666666607,
+              0.033333333333333326,
+              0.08333333333333326
+            ]
+          },
+          "restricted_action_steps_difference": {
+            "estimate": -0.5354166666666647,
+            "task_cluster_percentile_95ci": [
+              -8.504166666666666,
+              5.5791666666666675
+            ],
+            "per_task": [
+              5.050000000000011,
+              -24.316666666666663,
+              6.833333333333314,
+              9.150000000000006,
+              0.7666666666666657,
+              7.633333333333326,
+              -6.48333333333332,
+              -2.916666666666657
+            ]
+          },
+          "episode_wall_seconds_all_attempts_difference": {
+            "estimate": 31.342487475597835,
+            "task_cluster_percentile_95ci": [
+              27.318669723341255,
+              34.91794905959833
+            ],
+            "per_task": [
+              30.444924155160948,
+              19.949543903721498,
+              37.944632429390914,
+              34.13922910113276,
+              28.847949479828827,
+              38.41366992758122,
+              29.50949605650191,
+              31.49045475146462
+            ]
+          }
+        }
+      },
+      "4": {
+        "discordant_00": 8,
+        "discordant_01_U_fail_P4_success": 19,
+        "discordant_10_U_success_P4_fail": 20,
+        "concordant_11": 433,
+        "leave_one_task_out": [
+          {
+            "omitted_task_id": 2,
+            "success_diff_pp": -0.4761904761904762,
+            "wall_diff_s": 7.929739786530401
+          },
+          {
+            "omitted_task_id": 3,
+            "success_diff_pp": -0.4761904761904762,
+            "wall_diff_s": 8.075915657122996
+          },
+          {
+            "omitted_task_id": 4,
+            "success_diff_pp": -0.2380952380952381,
+            "wall_diff_s": 7.610471991770014
+          },
+          {
+            "omitted_task_id": 5,
+            "success_diff_pp": 0.4761904761904762,
+            "wall_diff_s": 7.593324333674086
+          },
+          {
+            "omitted_task_id": 6,
+            "success_diff_pp": -0.4761904761904762,
+            "wall_diff_s": 7.877685759313837
+          },
+          {
+            "omitted_task_id": 7,
+            "success_diff_pp": -0.7142857142857143,
+            "wall_diff_s": 7.705180385666955
+          },
+          {
+            "omitted_task_id": 8,
+            "success_diff_pp": 0.7142857142857143,
+            "wall_diff_s": 7.691739965793455
+          },
+          {
+            "omitted_task_id": 9,
+            "success_diff_pp": -0.4761904761904762,
+            "wall_diff_s": 7.7080134761608425
+          }
+        ],
+        "frozen_task_cluster_bootstrap": {
+          "success_rate_difference": {
+            "estimate": -0.002083333333333312,
+            "task_cluster_percentile_95ci": [
+              -0.027083333333333307,
+              0.01875000000000003
+            ],
+            "per_task": [
+              0.01666666666666672,
+              0.01666666666666672,
+              0.0,
+              -0.04999999999999993,
+              0.01666666666666672,
+              0.033333333333333326,
+              -0.06666666666666665,
+              0.016666666666666607
+            ]
+          },
+          "restricted_action_steps_difference": {
+            "estimate": 1.758333333333331,
+            "task_cluster_percentile_95ci": [
+              -0.779166666666665,
+              4.422916666666662
+            ],
+            "per_task": [
+              1.2333333333333343,
+              0.3166666666666629,
+              1.6500000000000057,
+              7.433333333333323,
+              -1.3833333333333258,
+              -3.950000000000003,
+              7.633333333333326,
+              1.1333333333333258
+            ]
+          },
+          "episode_wall_seconds_all_attempts_difference": {
+            "estimate": 7.774008919504073,
+            "task_cluster_percentile_95ci": [
+              6.9700405077584335,
+              8.488160894588994
+            ],
+            "per_task": [
+              6.683892850319777,
+              5.660661756171612,
+              8.918767413642492,
+              9.038801020313985,
+              7.048271040835727,
+              8.255808656363904,
+              8.349891595478402,
+              8.235977022906686
+            ]
+          }
+        }
+      }
+    }
+  },
+  "memory_one_development_condition": {
+    "bf16_bytes": 5682665472,
+    "bf16_GB": 5.682665472,
+    "bf16_GiB": 5.292394638061523,
+    "offline_target_bytes": 5200095232,
+    "offline_target_GB": 5.200095232,
+    "offline_target_GiB": 4.842966079711914,
+    "difference_bytes": 482570240,
+    "difference_GiB": 0.4494285583496094,
+    "relative_target_peak_reduction_percent": 8.491969875364854,
+    "producer_peak_bytes": 9603243008,
+    "producer_peak_GiB": 8.943717002868652,
+    "producer_artifact_bytes": 725068704,
+    "producer_artifact_MB": 725.068704,
+    "producer_artifact_MiB": 691.4794006347656,
+    "offline_target_steady_s_per_call": 0.34175026678874726
+  }
+}
