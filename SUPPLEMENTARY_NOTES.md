@@ -29,3 +29,7 @@ The producer separately peaks at 9,603,243,008 allocator bytes. Historical contr
 All original data files remain byte-identical. The revised package fixes standalone primary-script path handling, appends portable revision checks and documents exact units, task IDs and timing boundaries. Original table input filenames are stable release identifiers; a figure-to-manuscript mapping is in the README.
 
 The package reproduces published summary calculations and figure construction. It does not contain all raw action/timestamp traces, controller receipts, model weights or simulator assets. The frozen observation-age distribution, client timing distribution and control-cost records cannot all be recreated from the episode CSV alone. Those limitations are explicit so that a successful analysis-script run is not confused with reproduction of the original A100 experiment.
+
+## S6. Correction to the joint-configuration contrast label
+
+The frozen `combined_vs_reference` contrast is P4/E4 minus U/E1. Its episode-time effect is -20.65 s (95% interval -23.47 to -18.11) and success difference is +5.00 percentage points (-1.88 to +13.96). It changes both precision and execution. A previous manuscript table incorrectly labelled this as E4 minus E1 within P4; the revised Table 4 corrects that label. The actual within-P4 episode-time difference of arm means is approximately -51.99 s, not -20.65 s. No confidence interval for the joint contrast is transferred to this within-P4 difference. The five original frozen contrasts and their intervals are unchanged.

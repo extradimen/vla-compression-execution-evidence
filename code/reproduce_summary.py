@@ -36,6 +36,7 @@ for arm in ARMS:
 weights = {
     "compression_at_E1": {"P4_E1": 1, "U_E1": -1},
     "compression_at_E4": {"P4_E4": 1, "U_E4": -1},
+    "combined_vs_reference": {"P4_E4": 1, "U_E1": -1},
     "execution_E4_vs_E1_uncompressed": {"U_E4": 1, "U_E1": -1},
     "interaction_difference_in_differences":
         {"P4_E4": 1, "P4_E1": -1, "U_E4": -1, "U_E1": 1},

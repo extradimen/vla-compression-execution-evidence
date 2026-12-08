@@ -36,7 +36,7 @@ The server mean is sum(inference_wall_seconds_total) / sum(inference_calls). The
 
 ## JSON evidence and appended checks
 
-`frozen_analysis.json` contains arm summaries, paired contrasts, task-level effects and bootstrap settings. Success differences are fractions (multiply by 100 for percentage points); wall differences are seconds. Contrast signs are P4 minus U, E4 minus E1, or the specified difference in differences.
+`frozen_analysis.json` contains arm summaries, paired contrasts, task-level effects and bootstrap settings. Success differences are fractions (multiply by 100 for percentage points); wall differences are seconds. Contrast signs are P4 minus U, E4 minus E1, or the specified difference in differences. The `combined_vs_reference` key is P4/E4 minus U/E1, changing both factors; it is not E4 minus E1 within P4.
 
 `recheck_arms.csv` recomputes episode means and server-call means and copies clearly labelled frozen aggregates. `recheck_tasks.csv` contains actual task IDs and E strata with 60 matched pairs per row. `recheck_summary.json` also records binary-pair discordance and leave-one-task-out effects. Its `discordant_00` legacy key denotes both routes failing, which is concordance; the two genuinely discordant cells are 01 and 10.
 

@@ -12,7 +12,7 @@ python3 code/recheck_revision.py --output-dir revision-check-output
 python3 code/build_manuscript_figures.py
 ```
 
-The first two scripts use the Python standard library (Python 3.10+ recommended). Figure rendering additionally uses NumPy and Matplotlib; the local verification versions are recorded in `analysis-environment.json`. These are analysis dependencies, not a reconstruction of the original A100 simulation environment. The figure script renders already supplied estimates; it does not rerun a model or estimate new effects.
+The primary script now verifies all five frozen contrasts, including the joint configuration contrast. The first two scripts use the Python standard library (Python 3.10+ recommended). Figure rendering additionally uses NumPy and Matplotlib; the local verification versions are recorded in `analysis-environment.json`. These are analysis dependencies, not a reconstruction of the original A100 simulation environment. The figure script renders already supplied estimates; it does not rerun a model or estimate new effects.
 
 `reproduce_summary.py` also accepts `--data-dir /path/to/data`. If obtained as a single `.py.txt` attachment, save a copy with a `.py` extension and provide the accompanying episode CSV through `--data-dir`. It accepts either `episodes.csv` or `ERX_supplement_episodes.csv`. The `.txt` suffix is an attachment compatibility convention; code does not need to appear in the journal's combined review PDF to be downloadable.
 
@@ -23,6 +23,7 @@ Verify file integrity before use with `shasum -a 256 -c SHA256SUMS` (or `sha256s
 - `data/episodes.csv`: 1,920 final episodes, four arms, including failures; pairing key `(task_id, state_id, seed)`.
 - `data/batches.csv`: 96 final batches. Each batch contains 20 episodes and one model initialization; batch-level server times and allocator peaks cannot be interpreted as individual-episode observations.
 - `data/frozen_analysis.json`: sealed final estimates and 10,000-draw, eight-task cluster bootstrap intervals (seed 20261017). `reproduce_summary.py` independently recalculates the primary means and intervals using the same convention.
+- `data/revision-table4-corrected-contrasts.csv`: all five correctly labelled manuscript Table 4 contrasts; the joint P4/E4 - U/E1 row changes both factors.
 - `data/table-1-final-arms.csv` and `table-2-paired-effects.csv`: original summary table inputs. These filenames are release identifiers, not the revised manuscript's table numbering.
 - `data/table-3-development-diagnostics.csv`, `memory-lifecycle.json`, `module-attribution.json`, `offline-target-summary.json`, `offline-producer-result.json`: post-final development evidence. These are not independently frozen quality confirmation data.
 - `data/holdout-reservation.json`: original reservation record. Its historical `status` text records the state at reservation, not the current completion state. Tasks 0-1 were reserved for development; final tasks are 2-9, initial-state IDs 20-39, seeds 53/67/79. Training exposure is unknown.
